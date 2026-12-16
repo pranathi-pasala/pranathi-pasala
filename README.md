@@ -1,4 +1,4 @@
-\<div align="center">
+<div align="center">
 
 # PRANATHI PASALA
 
@@ -6,9 +6,14 @@
 
 **Building practical solutions through programming, data and technology.**
 
-\<a href="[https://github.com/pranathi-pasala](https://github.com/pranathi-pasala)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/pranathi-pasala-1554b5327/](https://www.linkedin.com/in/pranathi-pasala-1554b5327/)">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+<a href="https://github.com/pranathi-pasala">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/pranathi-pasala-1554b5327/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-\</div>
+</div>
 
 ---
 
@@ -18,38 +23,37 @@ I am a Computer Science Engineering student at **GITAM University, Visakhapatnam
 
 I enjoy working on technology-driven projects, exploring programming concepts and developing solutions to real-world problems.
 
-My interests include:
-
+**Areas of Interest**
 - Data Science and Data Analytics
 - Machine Learning and Artificial Intelligence
 - Database Management Systems
 - Software Development and Problem Solving
 
-Currently, I am strengthening my technical foundation and building practical experience through projects, internships and hackathons.
+Currently, I am strengthening my technical foundation and gaining practical experience through projects, internships and hackathons.
 
 ---
 
 ## TECHNICAL SKILLS
 
-**Programming Languages**
+### Programming Languages
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=c,python,java](https://skillicons.dev/icons?i=c,python,java)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=c,python,java" />
+</p>
 
-**Databases**
+### Databases
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mysql,postgresql](https://skillicons.dev/icons?i=mysql,postgresql)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgresql" />
+</p>
 
-**Tools & Platforms**
+### Tools & Platforms
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,googlecolab](https://skillicons.dev/icons?i=git,github,vscode,googlecolab)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,googlecolab" />
+</p>
 
-**Core Computer Science**
+### Core Computer Science
 
 - Data Structures and Algorithms
 - Database Management Systems
@@ -66,12 +70,13 @@ An AI-powered fitness application developed to provide interactive fitness assis
 
 **Technologies:** Python, Machine Learning, Streamlit
 
-- Developed an interactive fitness application.
-- Integrated AI/ML-based functionality.
-- Built and deployed a Streamlit application.
+**Highlights**
+- Interactive fitness application.
+- AI/ML-based functionality.
+- Streamlit application deployment.
 
-**Project Links:**
-[GitHub Repository](https://github.com/pranathi-pasala/AI-Gym-Fitness-Assistant) · [Live Demo](https://ai-gym-fitness-assistant-37dqdxq5elfzt59vnor6bc.streamlit.app/)
+**Project Links:**  
+[GitHub Repository](https://github.com/pranathi-pasala/AI-Gym-Fitness-Assistant) | [Live Demo](https://ai-gym-fitness-assistant-37dqdxq5elfzt59vnor6bc.streamlit.app/)
 
 ---
 
@@ -81,8 +86,7 @@ A Python-based dashboard designed to monitor project progress, visualize project
 
 **Technologies:** Python, Streamlit, Pandas, Matplotlib
 
-**Key Features:**
-
+**Key Features**
 - Project status monitoring and filtering.
 - Interactive data visualization.
 - CSV data upload and analysis.
@@ -99,8 +103,7 @@ A technology-driven project developed during the WOW Hackathon, focused on addre
 
 **Technologies:** React, TypeScript, Python, FastAPI, Scikit-learn, Pandas, NumPy, SQLAlchemy, Leaflet.
 
-**Technical Implementation:**
-
+**Technical Implementation**
 - Separate frontend and backend architecture.
 - React and TypeScript-based frontend.
 - Python and FastAPI backend.
@@ -109,7 +112,7 @@ A technology-driven project developed during the WOW Hackathon, focused on addre
 - Machine learning capabilities using Scikit-learn.
 - Data processing using Pandas and NumPy.
 
-[Explore Repository](https://github.com/pranathi-pasala/jalrakshak)
+**Repository:** [Explore JalRakshak](https://github.com/pranathi-pasala/jalrakshak)
 
 ---
 
@@ -117,8 +120,7 @@ A technology-driven project developed during the WOW Hackathon, focused on addre
 
 An AI-based early warning and risk mapping solution focused on water-borne diseases in rural Northeast India.
 
-**Project Focus:**
-
+**Project Focus**
 - Disease outbreak early warning.
 - Regional risk mapping.
 - AI-based approaches to public health challenges.
@@ -133,8 +135,7 @@ Working on an internship management platform designed to streamline internship w
 
 **Technologies:** PostgreSQL, Prisma, JWT and Web Development.
 
-**Key Modules:**
-
+**Key Modules**
 - Role-based access control.
 - Student and intern management.
 - Document upload and verification.
@@ -145,53 +146,52 @@ Working on an internship management platform designed to streamline internship w
 
 ## EXPERIENCE & PROFESSIONAL DEVELOPMENT
 
-**Trivion Technology**
-
+### Trivion Technology
 - Internship experience in the technology domain.
 - Exposure to practical technical work and professional development.
 
-**Sofzenix**
-
+### Sofzenix
 - Working on an Internship Management System.
 - Exploring database integration, authentication and application development.
 
-**Unlox**
-
+### Unlox
 - Completed AI/ML training.
 
 ---
 
 ## HACKATHONS & ACHIEVEMENTS
 
-- Smart India Hackathon — Participated twice.
-- WOW Hackathon by GCGC — Developed the JalRakshak project.
-- Worked on an AI-based disease early warning and risk mapping solution.
+- Participated in Smart India Hackathon (SIH) twice.
+- Participated in WOW Hackathon by GCGC with the JalRakshak project.
+- Worked on an AI-based early warning and risk mapping solution for water-borne diseases.
+- Completed AI/ML training at Unlox.
 
 ---
 
 ## GITHUB STATISTICS
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=pranathi-pasala&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=pranathi-pasala\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=pranathi-pasala&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=pranathi-pasala&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=pranathi-pasala\&layout=compact\&theme=github_dark\&hide_border=true)" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranathi-pasala&layout=compact&theme=github_dark&hide_border=true" />
 
-\</div>
+</div>
 
 ---
 
 ## CONNECT WITH ME
 
-\<div align="center">
+<div align="center">
 
 **Let's connect and collaborate!**
 
-\<a href="[https://github.com/pranathi-pasala](https://github.com/pranathi-pasala)">GitHub\</a>   |  
-\<a href="[https://www.linkedin.com/in/pranathi-pasala-1554b5327/](https://www.linkedin.com/in/pranathi-pasala-1554b5327/)">LinkedIn\</a>
+<a href="https://github.com/pranathi-pasala">GitHub</a>
+&nbsp; | &nbsp;
+<a href="https://www.linkedin.com/in/pranathi-pasala-1554b5327/">LinkedIn</a>
 
-\<br/>\<br/>
+<br/><br/>
 
 *Learn continuously. Build meaningfully. Grow consistently.*
 
-\</div>
+</div>
